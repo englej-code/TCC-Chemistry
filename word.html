@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Bondline for Word</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Bondline for Word. MIT License. The side panel; the editor itself is index.html. -->
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:16px;font:15px/1.45 "Segoe UI",system-ui,sans-serif;color:#111c28;background:#fff}
+h1{font-size:20px;margin:0 0 12px;color:#003466}h2{font-size:15px;margin:22px 0 4px}p{margin:0 0 10px}
+button{display:block;width:100%;min-height:44px;margin:0 0 10px;border:1px solid #003466;border-radius:5px;background:#fff;color:#003466;font:inherit;font-weight:600;cursor:pointer}
+button.go{background:#003466;color:#fff}button:hover{background:#0b5aa5;color:#fff}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #0b5aa5;outline-offset:2px}#msg{border-left:4px solid #ffc83d;background:#f3f6f9;padding:8px 10px;min-height:40px}#msg.bad{border-color:#b3261e}[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Bondline</h1>
+<button class="go" id="bNew" disabled>New drawing</button>
+<button id="bEdit" disabled>Edit selected drawing</button>
+<button id="bBack" hidden>Reopen the drawing I closed</button>
+<p id="msg" role="status">Connecting to Word...</p>
+<h2>How it works</h2>
+<p>New drawing puts the picture where your cursor is. To change one later, click it in the document and choose Edit selected drawing.</p>
+<p>The alt text is only a description. The editable drawing is stored inside the Word file, out of sight.</p>
+</main><script src="word.js"></script></body></html>
